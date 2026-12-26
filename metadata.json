@@ -1,0 +1,6 @@
+{
+  "name": "Infinity World",
+  "description": "Cross-platform 3D gaming experience combining open-world exploration, adventure, 3D puzzles, interactive physics sandbox, and real-time multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
